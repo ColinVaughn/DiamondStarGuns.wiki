@@ -4,6 +4,7 @@ Guns are easy to contribute they just need to be created with AZURELIB extension
 
 Animating
 When animating they need to have atleast all of these however the example models shows more advance ways to animate like example 1
+
 ![image](https://github.com/user-attachments/assets/210aba91-e60c-432b-b634-3d0e6620bf4e)
 
 
